@@ -24,12 +24,8 @@ val CANDIDATES: List<CandidateInfo> = listOf(
         photoUrl = "$WC/Fran%C3%A7ois_ASSELINEAU.jpg"),
     CandidateInfo("melenchon_jeanluc",   "Jean-Luc Mélenchon",     "LFI",                 "Gauche",          "#C8285C", secondaryColorHex = "#7C3AED",
         photoUrl = "$WC/Jean-Luc_MELENCHON_2016_2_(cropped).jpg"),
-    CandidateInfo("tondelier_marine",    "Marine Tondelier",       "Les Écologistes",     "Gauche",          "#2E8B57",
-        photoUrl = "$WC/Huma2023MarineTondelier.jpg"),
     CandidateInfo("bouamrane_karim",     "Karim Bouamrane",        "PS",                  "Gauche",          "#FF6D00",
         photoUrl = "$WC/Portrait-maire-karim-bouamrane-saint-ouen.jpg"),
-    CandidateInfo("ruffin_francois",     "François Ruffin",        "Debout !",            "Gauche",          "#B23A48",
-        photoUrl = "$WC/Fran%C3%A7ois_Ruffin.jpg"),
     CandidateInfo("batho_delphine",      "Delphine Batho",         "Génération écologie", "Gauche",          "#4F9D69",
         photoUrl = "$WC/Delphine_Batho_p1370391.jpg"),
     CandidateInfo("glucksmann_raphael",  "Raphaël Glucksmann",     "Place publique",      "Gauche",          "#F4A300",
@@ -65,6 +61,22 @@ val CANDIDATES: List<CandidateInfo> = listOf(
         photoUrl = "$WC/Clara_Egger.jpg"),
     CandidateInfo("lalanne_francis",    "Francis Lalanne",    "France Libre",           "Souverainiste", "#00695C",
         photoUrl = "$WC/Lalanne_2021_(cropped).jpg"),
+    CandidateInfo("villepin_dominique", "Dominique de Villepin", "La France humaniste", "Non classé",    "#2E7D9A",
+        photoUrl = "$WC/Dominique_de_Villepin_(2010).jpg"),
+    CandidateInfo("cazeneuve_bernard",  "Bernard Cazeneuve",      "La Convention",       "Gauche",          "#EF6C57",
+        photoUrl = "$WC/Bernard_Cazeneuve,_(42399145362)_(cropped).jpg"),
+    CandidateInfo("riner_teddy",        "Teddy Riner",            "Sans étiquette",      "Non classé",      "#1A237E",
+        photoUrl = "$WC/Teddy_Riner_Cannes_2016.jpg"),
+    CandidateInfo("polony_natacha",     "Natacha Polony",         "Nous sommes la France","Non classé",     "#A0522D",
+        photoUrl = "$WC/Natacha_Polony_Cannes_2015.jpg"),
+    CandidateInfo("becht_olivier",      "Olivier Becht",          "Le Projet France",    "Centre",          "#E0A030",
+        photoUrl = "$WC/Olivier_Becht_(cropped).jpg"),
+    CandidateInfo("platret_gilles",     "Gilles Platret",         "Divers droite",       "Droite",          "#4A6FA5",
+        photoUrl = "$WC/Gilles_Platret.jpeg"),
+    // ⚠️ Markovic : pas de portrait libre de droits trouvé sur Commons — fallback initiales
+    CandidateInfo("markovic_mira",      "Mira Markovic",          "Parti animaliste",    "Non classé",      "#D81B60"),
+    CandidateInfo("lassalle_jean",      "Jean Lassalle",          "Résistons !",         "Non classé",      "#7B8F3A",
+        photoUrl = "$WC/Jean_Lassalle_2022.jpg"),
     // ⚠️ Mathieu : pas de page Wikipedia / portrait libre de droits trouvé — fallback initiales
     CandidateInfo("mathieu_benoit",     "Benoît Mathieu",     "Indépendant",            "Non classé",    "#757575"),
 )
@@ -105,12 +117,10 @@ data class CandidateUiState(
 
 val MOCK_VOTE_COUNTS: Map<String, Int> = mapOf(
     "lepen_marine"         to 8500,
-    "melenchon_jeanluc"    to 6000,
-    "tondelier_marine"     to 6000, // tied 2nd with Mélenchon
+    "melenchon_jeanluc"    to 14800, // inclut les voix de Tondelier (6000) et Ruffin (2800), ralliés
     "attal_gabriel"        to 5200,
     "philippe_edouard"     to 4800,
     "glucksmann_raphael"   to 3500,
-    "ruffin_francois"      to 2800,
     "retailleau_bruno"     to 2400,
     "bertrand_xavier"      to 1800,
     "zemmour_eric"         to 1200,

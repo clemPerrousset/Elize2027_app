@@ -22,8 +22,8 @@ android {
         applicationId = "com.applicationrush.elise2027"
         minSdk = 26
         targetSdk = 36
-        versionCode = 6
-        versionName = "3.1"
+        versionCode = 7
+        versionName = "4.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
