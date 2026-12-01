@@ -25,7 +25,7 @@ val CANDIDATES: List<CandidateInfo> = listOf(
     CandidateInfo("melenchon_jeanluc",   "Jean-Luc Mélenchon",     "LFI",                 "Gauche",          "#C8285C", secondaryColorHex = "#7C3AED",
         photoUrl = "$WC/Jean-Luc_MELENCHON_2016_2_(cropped).jpg"),
     CandidateInfo("bouamrane_karim",     "Karim Bouamrane",        "PS",                  "Gauche",          "#FF6D00",
-        photoUrl = "$WC/Portrait-maire-karim-bouamrane-saint-ouen.jpg"),
+        photoUrl = "$WC/Karim_Bouamrane_en_2026_(cropped).jpg"), // CC BY 4.0 — Oumma
     CandidateInfo("batho_delphine",      "Delphine Batho",         "Génération écologie", "Gauche",          "#4F9D69",
         photoUrl = "$WC/Delphine_Batho_p1370391.jpg"),
     CandidateInfo("glucksmann_raphael",  "Raphaël Glucksmann",     "Place publique",      "Gauche",          "#F4A300",
